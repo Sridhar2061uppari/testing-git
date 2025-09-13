@@ -154,6 +154,7 @@ class VADStream:
                         self.in_speech = False
                         self.speech_buffer = bytearray()
                         start_time = None
+                        # this is to avoid multiple prints if PRINT_PARTIALS
 
 # =======================
 # INIT MODELS
